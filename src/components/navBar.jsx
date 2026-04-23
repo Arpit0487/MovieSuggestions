@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import "../css/navBar.css"
+import "../css/navbar.css"
 
 function navBar() {
     return (
