@@ -1,0 +1,36 @@
+whenever we create a form to take some value from user, we always have to connect it with useState 
+so that we can process the value entered by user and later use it to process using api or whatever
+
+
+whenever state changes the linked component rerender itself everytime
+
+
+when we want to access different pages like /home, /favorites, /login. we have to install a new module
+npm i react-router-dom then go to mai.jsx file first import it and then render your app.jsx in special 
+tags named BrowserRouter and then go to app.jsx and there create a router and specify that at what address 
+what you want to render also import routes route in app.jsx
+
+
+it is neccesary to start all component or pages name with capital letter, even if you name them starting with
+small letter, at the import or use time make first letter capital 
+
+
+it is usually good practice to create a seprate file that contains all of your api calls so that you can 
+keep all the networking operations or stuff related in a seprate file and find it easily
+
+
+for using an api key in our project these are the steps to follw
+1. create an api key usually created by filling form on official handle of website providing you free api key
+2. create a services folder in src and an file api.js in it
+3. there you have to declare all function you want to do with apis like searching or hotnews or newwestfirst
+4. each function should be async and await because you dont know time req to fetch detail 
+5. see C:\Users\Arpit\OneDrive\Desktop\vibe coding\movieFrontend\src\services\api.js for details
+
+
+when we call any api and store result inside any dataset, if that calling is inside any function, once any
+smaller change in it, whole component will rerender and call is done again to avoid that we use useeffect
+
+
+context will allow states to be globally available to anything thats within the provided context
+
+
